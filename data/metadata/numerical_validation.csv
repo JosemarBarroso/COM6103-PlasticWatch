@@ -1,0 +1,8 @@
+dataset,eligible_rows,valid_values,invalid_values,zero_values
+plastic_pollution,241,241,0,0
+pollution_per_capita,241,241,0,0
+plastic_waste,241,241,0,0
+waste_per_capita,241,241,0,0
+uncollected_waste_pollution,241,241,0,47
+gdp_per_capita,206,206,0,0
+waste_collection,14,14,0,0

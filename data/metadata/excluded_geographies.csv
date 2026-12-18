@@ -1,0 +1,91 @@
+dataset,entity,code,year,value,reason
+plastic_pollution,Africa (UN M49),UNM49_AFR,2020,15593568.0,non_iso_or_aggregate_code
+plastic_pollution,Akrotiri and Dhekelia,OWID_AKD,2020,5.4556904,non_iso_or_aggregate_code
+plastic_pollution,Americas (UN M49),UNM49_AMR,2020,4680903.0,non_iso_or_aggregate_code
+plastic_pollution,Asia (UN M49),UNM49_ASI,2020,28995218.0,non_iso_or_aggregate_code
+plastic_pollution,Europe (UN M49),UNM49_EUR,2020,2652463.8,non_iso_or_aggregate_code
+plastic_pollution,High-income countries,OWID_HIC,2020,162636.08,non_iso_or_aggregate_code
+plastic_pollution,Kosovo,OWID_KOS,2020,20973.947,non_iso_or_aggregate_code
+plastic_pollution,Low-income countries,OWID_LIC,2020,7488700.5,non_iso_or_aggregate_code
+plastic_pollution,Lower-middle-income countries,OWID_LMC,2020,30408730.0,non_iso_or_aggregate_code
+plastic_pollution,Northern Cyprus,OWID_CYN,2020,89.16167,non_iso_or_aggregate_code
+plastic_pollution,Oceania (UN M49),UNM49_OCE,2020,161664.56,non_iso_or_aggregate_code
+plastic_pollution,Paracel Islands,,2020,7.220044,missing_code
+plastic_pollution,Pitcairn Islands,,2020,0.8136741,missing_code
+plastic_pollution,Upper-middle-income countries,OWID_UMC,2020,14046225.0,non_iso_or_aggregate_code
+plastic_pollution,World,OWID_WRL,2020,52106292.0,non_iso_or_aggregate_code
+pollution_per_capita,Africa (UN M49),UNM49_AFR,2020,11.463041,non_iso_or_aggregate_code
+pollution_per_capita,Akrotiri and Dhekelia,OWID_AKD,2020,0.23539777,non_iso_or_aggregate_code
+pollution_per_capita,Americas (UN M49),UNM49_AMR,2020,4.5673437,non_iso_or_aggregate_code
+pollution_per_capita,Asia (UN M49),UNM49_ASI,2020,6.254765,non_iso_or_aggregate_code
+pollution_per_capita,Europe (UN M49),UNM49_EUR,2020,3.5658908,non_iso_or_aggregate_code
+pollution_per_capita,High-income countries,OWID_HIC,2020,0.13357951,non_iso_or_aggregate_code
+pollution_per_capita,Kosovo,OWID_KOS,2020,12.817961,non_iso_or_aggregate_code
+pollution_per_capita,Low-income countries,OWID_LIC,2020,10.240077,non_iso_or_aggregate_code
+pollution_per_capita,Lower-middle-income countries,OWID_LMC,2020,9.572749,non_iso_or_aggregate_code
+pollution_per_capita,Northern Cyprus,OWID_CYN,2020,0.26655626,non_iso_or_aggregate_code
+pollution_per_capita,Oceania (UN M49),UNM49_OCE,2020,3.6913612,non_iso_or_aggregate_code
+pollution_per_capita,Paracel Islands,,2020,18.24816,missing_code
+pollution_per_capita,Pitcairn Islands,,2020,12.153927,missing_code
+pollution_per_capita,Upper-middle-income countries,OWID_UMC,2020,5.1852093,non_iso_or_aggregate_code
+pollution_per_capita,World,OWID_WRL,2020,6.65102,non_iso_or_aggregate_code
+plastic_waste,Africa (UN M49),UNM49_AFR,2020,29189810.0,non_iso_or_aggregate_code
+plastic_waste,Akrotiri and Dhekelia,OWID_AKD,2020,1632.8997,non_iso_or_aggregate_code
+plastic_waste,Americas (UN M49),UNM49_AMR,2020,54896664.0,non_iso_or_aggregate_code
+plastic_waste,Asia (UN M49),UNM49_ASI,2020,128578824.0,non_iso_or_aggregate_code
+plastic_waste,Europe (UN M49),UNM49_EUR,2020,37249990.0,non_iso_or_aggregate_code
+plastic_waste,High-income countries,OWID_HIC,2020,76357576.0,non_iso_or_aggregate_code
+plastic_waste,Kosovo,OWID_KOS,2020,81350.96,non_iso_or_aggregate_code
+plastic_waste,Low-income countries,OWID_LIC,2020,11676895.0,non_iso_or_aggregate_code
+plastic_waste,Lower-middle-income countries,OWID_LMC,2020,76924700.0,non_iso_or_aggregate_code
+plastic_waste,Northern Cyprus,OWID_CYN,2020,19399.002,non_iso_or_aggregate_code
+plastic_waste,Oceania (UN M49),UNM49_OCE,2020,2126819.2,non_iso_or_aggregate_code
+plastic_waste,Paracel Islands,,2020,13.722265,missing_code
+plastic_waste,Pitcairn Islands,,2020,1.1749508,missing_code
+plastic_waste,Upper-middle-income countries,OWID_UMC,2020,95105020.0,non_iso_or_aggregate_code
+plastic_waste,World,OWID_WRL,2020,259511020.0,non_iso_or_aggregate_code
+waste_per_capita,Africa (UN M49),UNM49_AFR,2020,21.45782,non_iso_or_aggregate_code
+waste_per_capita,Akrotiri and Dhekelia,OWID_AKD,2020,70.455055,non_iso_or_aggregate_code
+waste_per_capita,Americas (UN M49),UNM49_AMR,2020,53.56487,non_iso_or_aggregate_code
+waste_per_capita,Asia (UN M49),UNM49_ASI,2020,27.736652,non_iso_or_aggregate_code
+waste_per_capita,Europe (UN M49),UNM49_EUR,2020,50.077747,non_iso_or_aggregate_code
+waste_per_capita,High-income countries,OWID_HIC,2020,62.715527,non_iso_or_aggregate_code
+waste_per_capita,Kosovo,OWID_KOS,2020,49.716602,non_iso_or_aggregate_code
+waste_per_capita,Low-income countries,OWID_LIC,2020,15.967031,non_iso_or_aggregate_code
+waste_per_capita,Lower-middle-income countries,OWID_LMC,2020,24.216103,non_iso_or_aggregate_code
+waste_per_capita,Northern Cyprus,OWID_CYN,2020,57.994938,non_iso_or_aggregate_code
+waste_per_capita,Oceania (UN M49),UNM49_OCE,2020,48.56264,non_iso_or_aggregate_code
+waste_per_capita,Paracel Islands,,2020,34.682068,missing_code
+waste_per_capita,Pitcairn Islands,,2020,17.550352,missing_code
+waste_per_capita,Upper-middle-income countries,OWID_UMC,2020,35.108326,non_iso_or_aggregate_code
+waste_per_capita,World,OWID_WRL,2020,33.124847,non_iso_or_aggregate_code
+uncollected_waste_pollution,Africa (UN M49),UNM49_AFR,2020,11872071.0,non_iso_or_aggregate_code
+uncollected_waste_pollution,Akrotiri and Dhekelia,OWID_AKD,2020,0.0,non_iso_or_aggregate_code
+uncollected_waste_pollution,Americas (UN M49),UNM49_AMR,2020,3693091.5,non_iso_or_aggregate_code
+uncollected_waste_pollution,Asia (UN M49),UNM49_ASI,2020,18706230.0,non_iso_or_aggregate_code
+uncollected_waste_pollution,Europe (UN M49),UNM49_EUR,2020,1178687.4,non_iso_or_aggregate_code
+uncollected_waste_pollution,High-income countries,OWID_HIC,2020,33625.305,non_iso_or_aggregate_code
+uncollected_waste_pollution,Kosovo,OWID_KOS,2020,9765.167,non_iso_or_aggregate_code
+uncollected_waste_pollution,Low-income countries,OWID_LIC,2020,5970487.0,non_iso_or_aggregate_code
+uncollected_waste_pollution,Lower-middle-income countries,OWID_LMC,2020,19923786.0,non_iso_or_aggregate_code
+uncollected_waste_pollution,Northern Cyprus,OWID_CYN,2020,47.210598,non_iso_or_aggregate_code
+uncollected_waste_pollution,Oceania (UN M49),UNM49_OCE,2020,129093.84,non_iso_or_aggregate_code
+uncollected_waste_pollution,Paracel Islands,,2020,6.749601,missing_code
+uncollected_waste_pollution,Pitcairn Islands,,2020,0.6774926,missing_code
+uncollected_waste_pollution,Upper-middle-income countries,OWID_UMC,2020,9661096.0,non_iso_or_aggregate_code
+uncollected_waste_pollution,World,OWID_WRL,2020,35588990.0,non_iso_or_aggregate_code
+gdp_per_capita,Channel Islands,OWID_CIS,2020,58636.703,non_iso_or_aggregate_code
+gdp_per_capita,East Asia and Pacific (WB),WB_EAP,2020,11313.832,non_iso_or_aggregate_code
+gdp_per_capita,Europe and Central Asia (WB),WB_ECA,2020,23085.049,non_iso_or_aggregate_code
+gdp_per_capita,European Union (27),OWID_EU27,2020,31435.043,non_iso_or_aggregate_code
+gdp_per_capita,High-income countries,OWID_HIC,2020,37706.035,non_iso_or_aggregate_code
+gdp_per_capita,Kosovo,OWID_KOS,2020,3990.9443,non_iso_or_aggregate_code
+gdp_per_capita,Latin America and Caribbean (WB),WB_LAC,2020,7812.9575,non_iso_or_aggregate_code
+gdp_per_capita,Low-income countries,OWID_LIC,2020,705.636,non_iso_or_aggregate_code
+gdp_per_capita,Lower-middle-income countries,OWID_LMC,2020,1897.717,non_iso_or_aggregate_code
+gdp_per_capita,"Middle East, North Africa, Afghanistan and Pakistan (WB)",WB_MENAP,2020,5038.997,non_iso_or_aggregate_code
+gdp_per_capita,North America (WB),WB_NA,2020,57774.414,non_iso_or_aggregate_code
+gdp_per_capita,South Asia (WB),WB_SA,2020,1806.9905,non_iso_or_aggregate_code
+gdp_per_capita,Sub-Saharan Africa (WB),WB_SSA,2020,1529.9103,non_iso_or_aggregate_code
+gdp_per_capita,Upper-middle-income countries,OWID_UMC,2020,8191.065,non_iso_or_aggregate_code
+gdp_per_capita,World,OWID_WRL,2020,10575.22,non_iso_or_aggregate_code

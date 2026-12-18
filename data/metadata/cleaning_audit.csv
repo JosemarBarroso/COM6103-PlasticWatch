@@ -1,0 +1,8 @@
+dataset,raw_rows,discarded_other_years,rows_in_2020,excluded_2020_non_iso_or_missing,eligible_2020_rows,numeric_parse_failures,duplicate_eligible_keys
+plastic_pollution,256,0,256,15,241,0,0
+pollution_per_capita,256,0,256,15,241,0,0
+plastic_waste,256,0,256,15,241,0,0
+waste_per_capita,256,0,256,15,241,0,0
+uncollected_waste_pollution,256,0,256,15,241,0,0
+gdp_per_capita,12384,12163,221,15,206,0,0
+waste_collection,197,183,14,0,14,0,0

@@ -1,0 +1,4 @@
+dataset,valid_matched_rows,reference_rows,coverage_pct
+integrated_pollution,241,241,100.0
+gdp,206,241,85.47717842323651
+waste_collection_separate,14,241,5.809128630705394

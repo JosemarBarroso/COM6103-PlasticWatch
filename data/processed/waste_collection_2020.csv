@@ -1,0 +1,15 @@
+entity,code,year,waste_collection_pct,matches_pollution_entity
+Albania,ALB,2020,89.3,True
+Bahrain,BHR,2020,100.0,True
+Brunei,BRN,2020,100.0,True
+Czechia,CZE,2020,100.0,True
+Finland,FIN,2020,100.0,True
+Kuwait,KWT,2020,99.2,True
+Lithuania,LTU,2020,99.0,True
+Mexico,MEX,2020,88.9,True
+Malaysia,MYS,2020,10.0,True
+Oman,OMN,2020,100.0,True
+Poland,POL,2020,100.0,True
+Qatar,QAT,2020,100.0,True
+Turkmenistan,TKM,2020,99.8,True
+Turkey,TUR,2020,81.9,True

@@ -1,0 +1,13 @@
+check,passed
+primary_keys_unique,True
+primary_key_set_preserved,True
+all_observations_2020,True
+all_codes_in_iso_snapshot,True
+primary_values_finite,True
+primary_values_nonnegative,True
+full_population_preserved,True
+gdp_subset_only_valid_gdp,True
+gdp_subset_count_matches,True
+no_missing_gdp_imputed,True
+collection_kept_separate,True
+raw_hashes_unchanged,True

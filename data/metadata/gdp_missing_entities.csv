@@ -1,0 +1,36 @@
+entity,code,year,gdp_join_status
+Aland Islands,ALA,2020,left_only
+Anguilla,AIA,2020,left_only
+Bonaire Sint Eustatius and Saba,BES,2020,left_only
+British Virgin Islands,VGB,2020,left_only
+Christmas Island,CXR,2020,left_only
+Cocos Islands,CCK,2020,left_only
+Cook Islands,COK,2020,left_only
+Eritrea,ERI,2020,left_only
+Falkland Islands,FLK,2020,left_only
+French Guiana,GUF,2020,left_only
+Gibraltar,GIB,2020,left_only
+Guadeloupe,GLP,2020,left_only
+Guernsey,GGY,2020,left_only
+Jersey,JEY,2020,left_only
+Liechtenstein,LIE,2020,left_only
+Martinique,MTQ,2020,left_only
+Mayotte,MYT,2020,left_only
+Montserrat,MSR,2020,left_only
+New Caledonia,NCL,2020,left_only
+Niue,NIU,2020,left_only
+Norfolk Island,NFK,2020,left_only
+North Korea,PRK,2020,left_only
+Reunion,REU,2020,left_only
+Saint Barthelemy,BLM,2020,left_only
+Saint Helena,SHN,2020,left_only
+Saint Martin (French part),MAF,2020,left_only
+Saint Pierre and Miquelon,SPM,2020,left_only
+South Sudan,SSD,2020,left_only
+Svalbard and Jan Mayen,SJM,2020,left_only
+Taiwan,TWN,2020,left_only
+Tokelau,TKL,2020,left_only
+Vatican,VAT,2020,left_only
+Wallis and Futuna,WLF,2020,left_only
+Western Sahara,ESH,2020,left_only
+Yemen,YEM,2020,left_only
