@@ -1,0 +1,4 @@
+scenario,n_draws,prob_avoided_ge_10m_conditional,prob_avoid_ge_10pct_total_conditional
+Conservative,20000,0.0,0.14215
+Moderate,20000,0.31395,0.9519
+Ambitious,20000,1.0,1.0
