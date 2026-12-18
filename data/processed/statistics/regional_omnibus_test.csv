@@ -1,0 +1,2 @@
+test,n,groups,H,df,p_value,rank_effect_estimate,reject_at_0_05
+Kruskal-Wallis,240,5,75.24136691898968,4,1.771596131233392e-15,0.30315475284676463,True

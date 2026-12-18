@@ -1,0 +1,3 @@
+has_valid_gdp,n,median_pollution_kg_pc,median_total_pollution_t,total_pollution_t,share_of_included_pollution_pct
+False,35,0.777337,29.799425,942588.515216215,1.8097045445179645
+True,206,7.2435341,21129.662,51142627.166622296,98.19029545548203

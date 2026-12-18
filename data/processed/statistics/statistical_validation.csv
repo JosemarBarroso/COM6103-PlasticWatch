@@ -1,0 +1,14 @@
+check,passed
+phase3_inputs_unchanged,True
+rank_sample_preserved,True
+classified_regional_count_reconciles,True
+log_sample_accounted_for,True
+all_correlation_p_values_valid,True
+holm_not_smaller_than_raw,True
+regional_pairwise_p_values_valid,True
+rank_effects_bounded,True
+primary_model_sample_reconciles,True
+holdout_covers_classified_sample,True
+eda_spearman_agreement_if_available,True
+regional_gdp_counts_reconcile,True
+finite_primary_coefficients,True

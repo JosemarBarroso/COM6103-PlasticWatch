@@ -1,0 +1,4 @@
+hypothesis,x,y,relationship,n,spearman_rho,ci95_low_pointwise,ci95_high_pointwise,bootstrap_valid,permutations,p_permutation,p_holm,reject_at_0_05
+H1,gdp_per_capita_usd_2015,waste_generated_kg_per_capita,GDP per capita vs Waste per capita,206,0.8610892043914109,0.8133625863312521,0.8945394856422998,2000,19999,5e-05,0.00015000000000000001,True
+H2,gdp_per_capita_usd_2015,pollution_kg_per_capita,GDP per capita vs Pollution per capita,206,-0.803082498532879,-0.8518410288502802,-0.7343901758065723,2000,19999,5e-05,0.00015000000000000001,True
+H3,waste_generated_kg_per_capita,pollution_kg_per_capita,Waste per capita vs Pollution per capita,206,-0.6749944232240975,-0.7358936312305477,-0.5963140279889804,2000,19999,5e-05,0.00015000000000000001,True
