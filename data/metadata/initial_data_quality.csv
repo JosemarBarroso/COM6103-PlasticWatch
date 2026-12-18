@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,Missing Values,Exact Duplicates,Duplicate Code-Year Keys,Earliest Year,Latest Year,2020 Records
+plastic_pollution,256,4,2,0,0,2020,2020,256
+pollution_per_capita,256,4,2,0,0,2020,2020,256
+plastic_waste,256,4,2,0,0,2020,2020,256
+waste_per_capita,256,4,2,0,0,2020,2020,256
+uncollected_waste_pollution,256,4,2,0,0,2020,2020,256
+gdp_per_capita,12384,4,0,0,0,1960,2025,221
+waste_collection,197,4,0,0,0,2000,2025,14

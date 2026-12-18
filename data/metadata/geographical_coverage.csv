@@ -1,0 +1,8 @@
+Dataset,2020 Observations,Unique Entities,Three-Letter Codes,Other or Missing Codes
+plastic_pollution,256,256,241,15
+pollution_per_capita,256,256,241,15
+plastic_waste,256,256,241,15
+waste_per_capita,256,256,241,15
+uncollected_waste_pollution,256,256,241,15
+gdp_per_capita,221,221,206,15
+waste_collection,14,14,14,0
