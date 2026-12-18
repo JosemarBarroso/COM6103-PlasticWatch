@@ -1,0 +1,88 @@
+indicator,scale,entity,code,original_value,side
+pollution_t,original,Afghanistan,AFG,457234.1,high
+pollution_t,original,Angola,AGO,550440.8,high
+pollution_t,original,Bangladesh,BGD,1748214.6,high
+pollution_t,original,Brazil,BRA,1444823.6,high
+pollution_t,original,China,CHN,2808179.0,high
+pollution_t,original,Cote d'Ivoire,CIV,394833.56,high
+pollution_t,original,Cameroon,CMR,432957.44,high
+pollution_t,original,Democratic Republic of Congo,COD,963327.8,high
+pollution_t,original,Egypt,EGY,807596.25,high
+pollution_t,original,Ethiopia,ETH,651876.5,high
+pollution_t,original,Indonesia,IDN,3352228.8,high
+pollution_t,original,India,IND,9275777.0,high
+pollution_t,original,Iran,IRN,560725.4,high
+pollution_t,original,Iraq,IRQ,799891.1,high
+pollution_t,original,Kenya,KEN,602474.5,high
+pollution_t,original,Cambodia,KHM,413564.0,high
+pollution_t,original,Mexico,MEX,767446.5,high
+pollution_t,original,Myanmar,MMR,725433.2,high
+pollution_t,original,Nigeria,NGA,3532479.2,high
+pollution_t,original,Pakistan,PAK,2567460.5,high
+pollution_t,original,Philippines,PHL,819842.6,high
+pollution_t,original,Russia,RUS,1702453.5,high
+pollution_t,original,Sudan,SDN,529960.75,high
+pollution_t,original,Thailand,THA,995718.5,high
+pollution_t,original,Turkey,TUR,486397.78,high
+pollution_t,original,Tanzania,TZA,778932.5,high
+pollution_t,original,Uganda,UGA,617565.2,high
+pollution_t,original,Ukraine,UKR,417655.44,high
+pollution_t,original,Uzbekistan,UZB,395210.8,high
+pollution_t,original,Vietnam,VNM,754958.9,high
+pollution_t,original,South Africa,ZAF,609756.6,high
+waste_generated_t,original,Argentina,ARG,2405453.0,high
+waste_generated_t,original,Bangladesh,BGD,3252683.5,high
+waste_generated_t,original,Brazil,BRA,8787108.0,high
+waste_generated_t,original,Canada,CAN,1902930.5,high
+waste_generated_t,original,China,CHN,41302464.0,high
+waste_generated_t,original,Colombia,COL,1771951.9,high
+waste_generated_t,original,Germany,DEU,4128099.2,high
+waste_generated_t,original,Egypt,EGY,3253851.2,high
+waste_generated_t,original,Spain,ESP,3476914.8,high
+waste_generated_t,original,France,FRA,4278313.5,high
+waste_generated_t,original,United Kingdom,GBR,3669760.2,high
+waste_generated_t,original,Indonesia,IDN,8142919.5,high
+waste_generated_t,original,India,IND,27781626.0,high
+waste_generated_t,original,Iran,IRN,2876160.5,high
+waste_generated_t,original,Iraq,IRQ,1798257.4,high
+waste_generated_t,original,Italy,ITA,3995200.5,high
+waste_generated_t,original,Japan,JPN,5867851.5,high
+waste_generated_t,original,South Korea,KOR,2510346.5,high
+waste_generated_t,original,Mexico,MEX,5755278.5,high
+waste_generated_t,original,Nigeria,NGA,5619360.0,high
+waste_generated_t,original,Pakistan,PAK,4939340.5,high
+waste_generated_t,original,Philippines,PHL,3552568.2,high
+waste_generated_t,original,Poland,POL,2069653.8,high
+waste_generated_t,original,Russia,RUS,6099985.0,high
+waste_generated_t,original,Saudi Arabia,SAU,2708362.2,high
+waste_generated_t,original,Thailand,THA,3427885.5,high
+waste_generated_t,original,Turkey,TUR,4034216.0,high
+waste_generated_t,original,United States,USA,24973222.0,high
+waste_generated_t,original,Vietnam,VNM,3644427.2,high
+waste_generated_t,original,South Africa,ZAF,2396126.0,high
+waste_generated_t,log10,Cocos Islands,CCK,14.633866,low
+waste_generated_t,log10,Niue,NIU,57.442833,low
+waste_generated_t,log10,Tokelau,TKL,21.178879,low
+waste_generated_t,log10,Vatican,VAT,56.10116,low
+waste_generated_kg_per_capita,original,United Arab Emirates,ARE,111.069664,high
+waste_generated_kg_per_capita,log10,Ethiopia,ETH,7.916454,low
+waste_generated_kg_per_capita,log10,Guinea,GIN,9.974906,low
+waste_generated_kg_per_capita,log10,Niger,NER,7.6309223,low
+gdp_per_capita_usd_2015,original,Australia,AUS,58377.766,high
+gdp_per_capita_usd_2015,original,Bermuda,BMU,98846.445,high
+gdp_per_capita_usd_2015,original,Switzerland,CHE,86293.92,high
+gdp_per_capita_usd_2015,original,Cayman Islands,CYM,75199.65,high
+gdp_per_capita_usd_2015,original,Denmark,DNK,55934.555,high
+gdp_per_capita_usd_2015,original,Faroe Islands,FRO,54305.793,high
+gdp_per_capita_usd_2015,original,Greenland,GRL,48169.94,high
+gdp_per_capita_usd_2015,original,Isle of Man,IMN,86595.07,high
+gdp_per_capita_usd_2015,original,Ireland,IRL,80927.94,high
+gdp_per_capita_usd_2015,original,Iceland,ISL,52464.31,high
+gdp_per_capita_usd_2015,original,Luxembourg,LUX,105274.18,high
+gdp_per_capita_usd_2015,original,Monaco,MCO,161262.84,high
+gdp_per_capita_usd_2015,original,Netherlands,NLD,47086.566,high
+gdp_per_capita_usd_2015,original,Norway,NOR,78387.05,high
+gdp_per_capita_usd_2015,original,Qatar,QAT,57769.605,high
+gdp_per_capita_usd_2015,original,Singapore,SGP,59083.86,high
+gdp_per_capita_usd_2015,original,Sweden,SWE,51624.582,high
+gdp_per_capita_usd_2015,original,United States,USA,59533.61,high

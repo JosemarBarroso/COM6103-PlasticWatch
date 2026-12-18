@@ -1,0 +1,7 @@
+region,entities,gdp_matches,gdp_coverage_pct,gdp_missing
+Asia,50,48,96.0,2
+Africa,58,52,89.65517241379311,6
+Americas,55,44,80.0,11
+Europe,51,44,86.27450980392157,7
+Oceania,26,18,69.23076923076923,8
+Unclassified,1,0,0.0,1

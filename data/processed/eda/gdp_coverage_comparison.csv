@@ -1,0 +1,3 @@
+has_valid_gdp,areas,pollution_t,median_area_pollution_t,median_area_pollution_kg_pc,area_share_pct,pollution_share_pct,group
+False,35,942588.515216215,29.799425,0.777337,14.522821576763485,1.8097045445179645,GDP missing
+True,206,51142627.166622296,21129.662,7.2435341,85.47717842323651,98.19029545548203,GDP matched

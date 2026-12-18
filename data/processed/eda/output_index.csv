@@ -1,0 +1,10 @@
+item,description
+regional_summary.csv,M49 included-area sums and unweighted area medians
+included_area_kpis.csv,2020 totals and ratios of sums; included areas only
+descriptive_statistics.csv,Per-indicator descriptive statistics and missing counts
+pollution_concentration.csv,Cumulative emissions share ranked by total area emissions
+uncollected_pollution_baseline.csv,Baseline estimates for later hypothetical scenarios
+correlation_*.csv,Exploratory raw/rank/log correlations; not causal evidence
+flagged_outliers.csv,IQR screen; no records removed
+gdp_coverage_*.csv,Matched versus missing GDP and regional coverage
+m49_region_lookup.csv,UNSD M49 region mapping snapshot accessed 18 Dec 2026

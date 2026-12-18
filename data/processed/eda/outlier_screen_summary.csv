@@ -1,0 +1,11 @@
+indicator,scale,screened_rows,lower_fence,upper_fence,flagged_rows
+pollution_t,original,241,-231224.29194999998,386009.45517,31
+pollution_t,log10,241,-1.8404919167110596,9.406791177419047,0
+pollution_kg_per_capita,original,241,-16.901192424999998,28.925278655,0
+pollution_kg_per_capita,log10,241,-2.9722423454638816,3.494835196322014,0
+waste_generated_t,original,241,-958637.10125,1640873.78075,30
+waste_generated_t,log10,241,1.787144074204,8.245331999213512,4
+waste_generated_kg_per_capita,original,241,-14.997031,102.355073,1
+waste_generated_kg_per_capita,log10,241,1.0073302803906334,2.2212437955268753,3
+gdp_per_capita_usd_2015,original,206,-23965.370937499996,45806.9389625,18
+gdp_per_capita_usd_2015,log10,206,1.915910226012749,5.719511682828478,0

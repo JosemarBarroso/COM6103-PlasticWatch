@@ -1,0 +1,11 @@
+position,entity,code,region,pollution_kg_per_capita
+1,Gibraltar,GIB,Europe,0.028370496
+2,Singapore,SGP,Asia,0.02964416
+3,Vatican,VAT,Europe,0.031234784
+4,Macao,MAC,Asia,0.03801318
+5,Bahrain,BHR,Asia,0.038585633
+6,Monaco,MCO,Europe,0.041476604
+7,Hong Kong,HKG,Asia,0.045890883
+8,Japan,JPN,Asia,0.049544156
+9,South Korea,KOR,Asia,0.055418983
+10,Taiwan,TWN,Unclassified,0.05875851

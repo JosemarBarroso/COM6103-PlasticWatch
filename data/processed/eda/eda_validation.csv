@@ -1,0 +1,9 @@
+check,passed
+full_key_set_preserved,True
+gdp_key_set_preserved,True
+regional_count_reconciles,True
+regional_pollution_total_reconciles,True
+gdp_group_counts_reconcile,True
+gdp_group_pollution_reconciles,True
+no_phase2_file_changed,True
+collection_kept_separate,True

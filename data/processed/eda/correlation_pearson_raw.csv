@@ -1,0 +1,4 @@
+,gdp_per_capita_usd_2015,waste_generated_kg_per_capita,pollution_kg_per_capita
+gdp_per_capita_usd_2015,1.0,0.5478570975542405,-0.6199649694805213
+waste_generated_kg_per_capita,0.5478570975542405,1.0,-0.6514873223623109
+pollution_kg_per_capita,-0.6199649694805213,-0.6514873223623109,1.0
