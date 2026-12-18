@@ -1,0 +1,14 @@
+{
+  "run_utc": "2026-12-18T09:23:45.673273+00:00",
+  "python": "3.10.11",
+  "system": "Windows",
+  "machine": "AMD64",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "streamlit": "1.65.0",
+    "plotly": "7.2.0",
+    "statsmodels": "0.15.0"
+  }
+}

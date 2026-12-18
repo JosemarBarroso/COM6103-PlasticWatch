@@ -1,0 +1,47 @@
+{
+  "run_utc": "2026-12-18T09:23:45.673273+00:00",
+  "groups": [
+    {
+      "group": "Phase 6 calculation unit tests",
+      "planned": 13,
+      "executed": 13,
+      "passed": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.168,
+      "successful": true
+    },
+    {
+      "group": "Phase 7 real-data integration",
+      "planned": 12,
+      "executed": 12,
+      "passed": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.875,
+      "successful": true
+    },
+    {
+      "group": "Phase 7 headless Streamlit interactions",
+      "planned": 9,
+      "executed": 9,
+      "passed": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 19.881,
+      "successful": true
+    }
+  ],
+  "automated_passed": 34,
+  "automated_executed": 34,
+  "inputs_unchanged": true,
+  "performance_error": null,
+  "performance_targets_met": 7,
+  "performance_operations_measured": 7,
+  "automated_status": "PASS",
+  "manual_browser_accessibility_usability": "PENDING — complete the manual checklist",
+  "scope": "Headless widget execution and server calculation timings; not browser rendering or accessibility certification."
+}

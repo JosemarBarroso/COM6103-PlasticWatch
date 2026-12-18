@@ -1,0 +1,8 @@
+operation,repetitions,median_seconds,min_seconds,max_seconds,illustrative_target_seconds,target_met
+Read and validate CSV exports,5,0.207584,0.189189,0.221518,3.0,True
+Compute all-area KPIs,5,0.000315,0.000282,0.000384,0.1,True
+Filter Asia and compute KPIs,5,0.001234,0.001209,0.001525,0.1,True
+Fixed 25% intervention,5,0.00387,0.002766,0.004195,0.1,True
+"Rescale 60,000 Monte Carlo draws",5,0.032951,0.021365,0.056649,1.0,True
+Recompute four nonlinear models and holdouts,5,0.078856,0.071824,0.079118,2.0,True
+Generate filtered CSV download bytes,5,0.005169,0.004948,0.006881,0.5,True
